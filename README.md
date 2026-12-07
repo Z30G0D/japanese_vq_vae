@@ -11,8 +11,6 @@ waiting on AIST's download site.
 Original write-up: [Computer made Japanese letters through Variational
 Autoencoder](https://medium.com/@tomernahshon/computer-made-japanese-letters-through-variational-autoencoder-2fdb5b6a0990)
 
-Design: `docs/superpowers/specs/2026-11-05-japanese-vq-vae-design.md`
-
 ## Examples
 
 The 2018 panels are from that blog post: a convolutional VAE on ETL4 hiragana.

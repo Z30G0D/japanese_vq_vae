@@ -10,3 +10,6 @@ __pycache__/
 /results/
 /checkpoints/
 .ipynb_checkpoints/
+
+# Design and implementation plans stay local.
+/docs/superpowers/
